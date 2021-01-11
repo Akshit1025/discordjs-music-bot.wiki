@@ -14,8 +14,12 @@ You can host your discord bot on several platforms like:
 * [Repl.it](https://www.repl.it)
 
 ## :moneybag: Tip :moneybag: 
-Why are you increasing your storage by downloading my zip folder?
-The bot is already `online`.
+Why are you increasing your storage by downloading my zip folder?\
+The bot is already `online`.\
 Invite the bot to your server by clicking on [INVITE](https://discord.com/oauth2/authorize?client_id=794565107937443841&permissions=37088832&scope=bot)
+
+## :question: Query :question: 
+For any queries, feel free to mail me at problemsolver687@gmail.com.\
+I will read all your queries and reply to them so don't hesitate to mail me.
 
 ## :wave: Thank You :wave: 
