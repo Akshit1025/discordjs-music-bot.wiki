@@ -20,6 +20,7 @@ Invite the bot to your server by clicking on [INVITE](https://discord.com/oauth2
 
 ## :question: Query :question: 
 For any queries, feel free to mail me at problemsolver687@gmail.com.\
-I will read all your queries and reply to them so don't hesitate to mail me.
+I will read all your queries and reply to them so don't hesitate to mail me.\
+I have also turned on the discussions tab so that you all can discuss the issues in there.[(Discussions)](https://github.com/Akshit1025/discordjs-music-bot/discussions/1)
 
 ## :wave: Thank You :wave: 
